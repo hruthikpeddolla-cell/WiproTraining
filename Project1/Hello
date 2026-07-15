@@ -1,0 +1,22 @@
+switch(code) {
+				case 'e':
+					designation = "Engineer";
+					da = 20000;
+					break;
+				case 'c':
+					designation = "Consultant";
+					da = 32000;
+					break;
+				case 'k':
+					designation = "Clerk";
+					da = 12000;
+					break;
+				case 'r':
+					designation = "Receptionist";
+					da = 15000;
+					break;
+				case 'm':
+					designation = "Manager";
+					da = 40000;
+					break;
+				}
